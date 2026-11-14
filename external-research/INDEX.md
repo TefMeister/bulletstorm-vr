@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-07 (estate sweep) — CHECK-IN.** Inbox empty; watch check only (web and GitHub search): the official Bulletstorm VR (2024) is still the only VR version; no fan VR mod. Nothing new.
+**Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; watch check only: no fan VR mod for Full Clip Edition found (only the official Bulletstorm VR). Nothing new.
+
+_Previous: **Last `/gr` pass: 2026-11-07 (estate sweep) — CHECK-IN.** Inbox empty; watch check only (web and GitHub search): the official Bulletstorm VR (2024) is still the only VR version; no fan VR mod. Nothing new._
 
 _Previous: **Last `/gr` pass: 2026-10-26 (estate sweep) — CHECK-IN.** Inbox empty; watch check only: Bulletstorm VR (Incuvo, 2024) is still the only VR version, an official port, and no fan VR mod was found. Nothing new._
 
