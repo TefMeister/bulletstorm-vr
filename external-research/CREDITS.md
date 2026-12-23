@@ -18,3 +18,7 @@ are not, or you are a rights holder who wants something corrected or removed, op
 
 - **phunkaeg**, VR Modding Playbook — https://github.com/phunkaeg/vr-modding-playbook
 - **Mastersellz**, BL1GOTYVR — https://github.com/Mastersellz/BL1GOTYVR
+
+## Sources (2026-12-23)
+
+- **CR4zyHoBb1T52P1Ck**, BULLETSTORM_VR_DKMOD_RELEASES (README, releases): https://github.com/CR4zyHoBb1T52P1Ck/BULLETSTORM_VR_DKMOD_RELEASES
