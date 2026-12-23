@@ -1,5 +1,11 @@
 # bulletstorm-vr
 
+> ### ⏸️ Paused (2026-12-12)
+>
+> **There is an official [Bulletstorm VR](https://store.steampowered.com/app/2451320)**, and someone else is making a VR mod for the original.
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 **Bulletstorm: Full Clip Edition** (2011; Full Clip 2017), a flat-to-VR modding project. Started 2026-09-15.
 
 | Folder | What lives here |
